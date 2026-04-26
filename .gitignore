@@ -1,0 +1,7 @@
+backend/venv/
+backend/chroma_db/
+backend/doc_metadata.json
+backend/.env
+backend/uninstall.txt
+backend/__pycache__/
+frontend/node_modules/
